@@ -1,0 +1,75 @@
+/* ==========================
+   🌟 Brindha Retail Styles
+   Works with TailwindCSS
+   ========================== */
+
+/* ✨ Smooth animations for transitions */
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+/* 🏪 Shop header glow effect */
+h1 {
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 5px rgba(0, 115, 255, 0.3);
+}
+
+/* 💫 Button hover glow */
+button:hover {
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.4);
+}
+
+/* 💰 Discount box styling */
+.discount-box {
+  background: linear-gradient(135deg, #c6f6d5, #9ae6b4);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.3);
+}
+
+/* 🌙 Dark mode custom tweaks */
+.dark-mode {
+  background: radial-gradient(circle at top left, #111827, #1f2937);
+  color: #f3f4f6;
+}
+
+.dark-mode h1 {
+  color: #93c5fd;
+  text-shadow: 0 0 10px rgba(147, 197, 253, 0.6);
+}
+
+.dark-mode input,
+.dark-mode select {
+  background-color: #374151;
+  color: #f9fafb;
+  border: 1px solid #4b5563;
+}
+
+.dark-mode button:hover {
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+/* 💡 Input focus ring styling (extra pop) */
+input:focus,
+select:focus {
+  transform: scale(1.02);
+}
+
+/* 🧾 Footer text shimmer */
+footer, .powered-text {
+  background: linear-gradient(90deg, #60a5fa, #3b82f6, #2563eb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 4s infinite linear;
+}
+
+@keyframes shimmer {
+  0% { background-position: 0% }
+  100% { background-position: 200% }
+}
+body {
+  background-image: url("https://images.unsplash.com/photo-1585386959984-a41552231693?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
